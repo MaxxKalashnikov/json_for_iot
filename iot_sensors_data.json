@@ -49,7 +49,7 @@
     },
     {
       "house_id": 3,
-      "address": "78 Pine Road",
+      "address": "Professorin tie 25",
       "sensors": [
         {
           "sensor_id": "006",
