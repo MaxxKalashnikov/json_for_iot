@@ -1,0 +1,78 @@
+{
+  "houses": [
+    {
+      "house_id": 1,
+      "address": "Rokkarannantie 10",
+      "sensors": [
+        {
+          "sensor_id": "001",
+          "location": "Living Room",
+          "notes": "Temperature sensor near the window",
+          "timestamp": 1695546000,
+          "values": [21.5, 22.0, 21.8]
+        },
+        {
+          "sensor_id": "002",
+          "location": "Kitchen",
+          "notes": "Humidity sensor above the fridge",
+          "timestamp": 1695546060,
+          "values": [40, 42, 41]
+        }
+      ]
+    },
+    {
+      "house_id": 2,
+      "address": "Paavo Havaksen tie 5",
+      "sensors": [
+        {
+          "sensor_id": "003",
+          "location": "Garage",
+          "notes": "Motion detector near the door",
+          "timestamp": 1695546100,
+          "values": [0, 1, 0]
+        },
+        {
+          "sensor_id": "004",
+          "location": "Backyard",
+          "notes": "CO2 level sensor next to the garden",
+          "timestamp": 1695546150,
+          "values": [350, 360, 355]
+        },
+        {
+          "sensor_id": "005",
+          "location": "Bedroom",
+          "notes": "Temperature sensor near bed",
+          "timestamp": 1695546200,
+          "values": [19.0, 19.5, 19.2]
+        }
+      ]
+    },
+    {
+      "house_id": 3,
+      "address": "78 Pine Road",
+      "sensors": [
+        {
+          "sensor_id": "006",
+          "location": "Living room",
+          "notes": "Smoke sensor",
+          "timestamp": 1695546300,
+          "values": [0, 0, 1]
+        },
+        {
+          "sensor_id": "007",
+          "location": "Bathroom",
+          "notes": "Water leakage sensor under sink",
+          "timestamp": 1695546350,
+          "values": [0, 0, 0]
+        },
+        {
+          "sensor_id": "008",
+          "location": "Garden",
+          "notes": "Light sensor for outdoor lamps",
+          "timestamp": 1695546400,
+          "values": [300, 280, 320]
+        }
+      ]
+    }
+  ]
+}
